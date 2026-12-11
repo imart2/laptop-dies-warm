@@ -11,6 +11,7 @@ def validate(line: str) -> str:
     assert "\n" not in line, "entry must be exactly one line"
     assert line.strip(), "entry must not be only white space"
     assert line == line.strip(), "entry must not pad the line with spaces"
+    assert line.isascii(), "entry must be plain English ASCII"
     return line
 
 
